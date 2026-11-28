@@ -1,3 +1,5 @@
+<img src="docs/media/banner.svg" width="100%" alt="Carousel Kit: Instagram and LinkedIn carousels, rendered and checked. PNG plus LinkedIn PDF, 3 themes, 5 structures, MIT.">
+
 <img src="docs/media/themes.png" width="100%" alt="Three carousel covers for a fictional coffee roaster, one per theme: cream-ink with a cobalt rule and a pour-over illustration, editorial with a large serif headline, pop with heavy black type on an orange field.">
 
 # Carousel Kit

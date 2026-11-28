@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Carousel Kit: Instagram and LinkedIn carousels, rendered and checked." font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<style>@keyframes hop{0%,22%{transform:none}30%,52%{transform:translateX(176px)}60%,92%{transform:translateX(352px)}100%{transform:none}}.card{animation:hop 9s cubic-bezier(.6,0,.3,1) infinite}.dot{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.card,.dot{animation:none}}</style>
+<rect x="0.5" y="0.5" width="1279" height="359" rx="18" fill="#F6F2E7" stroke="#DDD5C2"/>
+<rect x="56" y="62" width="56" height="56" rx="14" fill="#0F5FCC"/>
+<text x="84" y="101" text-anchor="middle" font-size="30" font-weight="700" font-family="'Space Grotesk', Inter, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#fff">C</text>
+<text x="56" y="182" font-size="54" font-weight="700" font-family="'Space Grotesk', Inter, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0E0F13">Carousel Kit</text>
+<text x="56" y="226" font-size="22" fill="#6B6658">Instagram and LinkedIn carousels, rendered and checked.</text>
+<rect x="56" y="262" width="163" height="36" rx="18" fill="#EFE9DA" stroke="#DDD5C2"/><text x="138" y="286" text-anchor="middle" font-size="15" fill="#0E0F13">PNG + LinkedIn PDF</text>
+<rect x="231.20000000000002" y="262" width="200" height="36" rx="18" fill="#EFE9DA" stroke="#DDD5C2"/><text x="331" y="286" text-anchor="middle" font-size="15" fill="#0E0F13">3 themes · 5 structures</text>
+<rect x="443.40000000000003" y="262" width="126" height="36" rx="18" fill="#EFE9DA" stroke="#DDD5C2"/><text x="507" y="286" text-anchor="middle" font-size="15" fill="#0E0F13">MIT · fork it</text>
+<rect x="700" y="56" width="164" height="248" rx="12" fill="#EFE9DA" stroke="#DDD5C2"/><text x="716" y="86" font-size="14" font-weight="600" fill="#6B6658">Copy</text>
+<rect x="712" y="206" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="724" y="221" width="60" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="712" y="252" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="724" y="267" width="80" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="876" y="56" width="164" height="248" rx="12" fill="#EFE9DA" stroke="#DDD5C2"/><text x="892" y="86" font-size="14" font-weight="600" fill="#6B6658">Render</text>
+<rect x="888" y="206" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="900" y="221" width="80" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="888" y="252" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="900" y="267" width="100" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="1052" y="56" width="164" height="248" rx="12" fill="#EFE9DA" stroke="#DDD5C2"/><text x="1068" y="86" font-size="14" font-weight="600" fill="#6B6658">Checked</text>
+<rect x="1064" y="206" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="1076" y="221" width="100" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="1064" y="252" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="1076" y="267" width="60" height="8" rx="4" fill="#DDD5C2"/>
+<g class="card"><rect x="712" y="102" width="140" height="96" rx="10" fill="#FFFFFF" stroke="#0F5FCC" stroke-width="2"/><text x="726" y="132" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="12" fill="#0F5FCC">COVER</text><text x="726" y="152" font-size="15" font-weight="600" fill="#0E0F13">Slide 1 of 7</text><text x="726" y="172" font-size="13" fill="#6B6658">thumb test: PASS</text>
+<rect x="756" y="186" width="104" height="24" rx="12" fill="#0E0F13"/><circle class="dot" cx="772" cy="198" r="4" fill="#E8F04B"/><text x="782" y="203" font-size="12" font-weight="600" fill="#F6F2E7">/carousel</text>
+</g></svg>
