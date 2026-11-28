@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "brand.schema.json",
+  "title": "Brand",
+  "description": "One brand. Colours and fonts override the theme tokens; everything else has a house default.",
+  "type": "object",
+  "required": ["name", "handle"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1 },
+    "handle": { "type": "string", "pattern": "^@[A-Za-z0-9._]+$" },
+    "logo": { "type": "string", "description": "SVG or PNG path, relative to brand.json. Shown in the footer when footer.style is logo." },
+    "colors": {
+      "type": "object",
+      "description": "Overrides the theme's CSS tokens. Hex only, so contrast can be computed.",
+      "additionalProperties": false,
+      "properties": {
+        "paper": { "$ref": "#/definitions/hex" },
+        "ink": { "$ref": "#/definitions/hex" },
+        "accent": { "$ref": "#/definitions/hex" },
+        "accentInk": { "$ref": "#/definitions/hex", "description": "Text colour placed on the accent." },
+        "muted": { "$ref": "#/definitions/hex" }
+      }
+    },
+    "fonts": {
+      "type": "object",
+      "description": "Overrides the theme fonts. Install the @fontsource package first and list its CSS files in imports.",
+      "additionalProperties": false,
+      "properties": {
+        "display": { "type": "string" },
+        "text": { "type": "string" },
+        "mono": { "type": "string" },
+        "imports": { "type": "array", "items": { "type": "string", "pattern": "^@fontsource" } }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "style": { "enum": ["handle", "logo", "minimal"], "default": "handle", "description": "handle: @handle bottom left. logo: logo and @handle. minimal: counter and swipe cue only." }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "description": "House defaults for the checks, on the 1080px canvas. Raise them freely; lowering them is your call.",
+      "additionalProperties": false,
+      "properties": {
+        "minHeadlinePx": { "type": "number", "default": 64 },
+        "minBodyPx": { "type": "number", "default": 32 },
+        "minCaptionPx": { "type": "number", "default": 22 },
+        "maxWordsPerSlide": { "type": "integer", "default": 40 },
+        "safeZonePx": { "type": "integer", "default": 64, "description": "Inset on every side of a 1080x1350 slide." },
+        "storySafeTopPx": { "type": "integer", "default": 250 },
+        "storySafeBottomPx": { "type": "integer", "default": 400 },
+        "thumbWidthPx": { "type": "integer", "default": 130, "description": "Width of a profile grid tile on a phone." },
+        "thumbMinCapPx": { "type": "number", "default": 9, "description": "Cover headline cap height at thumbnail width." }
+      }
+    }
+  },
+  "definitions": {
+    "hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+  }
+}

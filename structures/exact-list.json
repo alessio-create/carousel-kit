@@ -1,0 +1,16 @@
+{
+  "theme": "pop",
+  "structure": "exact-list",
+  "notes": "Exact list: a set of tools, tips or resources. The cover states the exact count and the slides deliver exactly that many. No filler: if you have 4 good ones, promise 4.",
+  "caption": "[WRITE: caption. Its own hook, one line of context, one call to action]",
+  "sources": [{ "fact": "[WRITE: every number or claim on the slides]", "source": "[TO VERIFY: link or document]" }],
+  "slides": [
+    { "type": "cover", "headline": "[WRITE: 5 + the promise, 3 to 8 words]", "sub": "[WRITE: one line on why to swipe]", "notes": "The count in the headline is checked against the point slides." },
+    { "type": "point", "headline": "[WRITE: item 1, named so a reader could repeat it]", "body": "[WRITE: 1 to 2 sentences: what it is and why it matters]" },
+    { "type": "point", "headline": "[WRITE: item 2]", "body": "[WRITE: 1 to 2 sentences]" },
+    { "type": "point", "headline": "[WRITE: item 3]", "body": "[WRITE: 1 to 2 sentences]" },
+    { "type": "point", "headline": "[WRITE: item 4]", "body": "[WRITE: 1 to 2 sentences]" },
+    { "type": "point", "headline": "[WRITE: item 5]", "body": "[WRITE: 1 to 2 sentences]" },
+    { "type": "cta", "headline": "[WRITE: the takeaway in one line]", "action": "[WRITE: one action: save, follow, visit, reply]" }
+  ]
+}

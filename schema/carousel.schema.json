@@ -1,0 +1,172 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "carousel.schema.json",
+  "title": "Carousel",
+  "description": "One carousel: brand, theme, structure and slides. Paths are relative to this file.",
+  "type": "object",
+  "required": ["slug", "brand", "theme", "structure", "slides"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Output folder name: out/<slug>/" },
+    "title": { "type": "string", "description": "Working title, not shown on slides." },
+    "brand": { "type": "string", "description": "Path to brand.json, relative to this file." },
+    "theme": { "enum": ["cream-ink", "editorial", "pop"] },
+    "structure": { "enum": ["exact-list", "result-system", "named-techniques", "opinion", "walkthrough"] },
+    "caption": { "type": "string", "description": "Post caption. Its own hook plus context, not a copy of slide 1." },
+    "hashtags": { "type": "array", "items": { "type": "string", "pattern": "^#\\S+$" } },
+    "sources": {
+      "type": "array",
+      "description": "Facts table: every number or claim on the slides, with where it comes from.",
+      "items": {
+        "type": "object",
+        "required": ["fact", "source"],
+        "additionalProperties": false,
+        "properties": { "fact": { "type": "string" }, "source": { "type": "string" } }
+      }
+    },
+    "notes": { "type": "string" },
+    "slides": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 12,
+      "items": { "$ref": "#/definitions/slide" }
+    }
+  },
+  "definitions": {
+    "text": { "type": "string", "minLength": 1 },
+    "image": {
+      "type": "object",
+      "required": ["src", "alt"],
+      "additionalProperties": false,
+      "properties": {
+        "src": { "type": "string", "description": "PNG, JPG, WebP or SVG, relative to the carousel file." },
+        "alt": { "type": "string", "minLength": 10, "description": "What the image shows, in a plain sentence." },
+        "layout": { "enum": ["inset", "full"], "default": "inset", "description": "inset: a framed figure. full: full-bleed background behind the text." },
+        "credit": { "type": "string", "description": "Required by CC BY and similar licenses. Shown on the slide." }
+      }
+    },
+    "slide": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["cover", "point", "list", "steps", "quote", "stat", "compare", "myth-fact", "cta"] },
+        "image": { "$ref": "#/definitions/image" },
+        "source": { "type": "string", "description": "Short source line shown at the bottom of the slide." },
+        "alt": { "type": "string", "description": "Alt text for the whole slide. Generated from the slide text when missing." },
+        "notes": { "type": "string", "description": "Notes for the designer or fact-checker. Never rendered." }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "cover" } } }, "then": { "$ref": "#/definitions/cover" } },
+        { "if": { "properties": { "type": { "const": "point" } } }, "then": { "$ref": "#/definitions/point" } },
+        { "if": { "properties": { "type": { "const": "list" } } }, "then": { "$ref": "#/definitions/list" } },
+        { "if": { "properties": { "type": { "const": "steps" } } }, "then": { "$ref": "#/definitions/steps" } },
+        { "if": { "properties": { "type": { "const": "quote" } } }, "then": { "$ref": "#/definitions/quote" } },
+        { "if": { "properties": { "type": { "const": "stat" } } }, "then": { "$ref": "#/definitions/stat" } },
+        { "if": { "properties": { "type": { "const": "compare" } } }, "then": { "$ref": "#/definitions/compare" } },
+        { "if": { "properties": { "type": { "const": "myth-fact" } } }, "then": { "$ref": "#/definitions/mythFact" } },
+        { "if": { "properties": { "type": { "const": "cta" } } }, "then": { "$ref": "#/definitions/cta" } }
+      ]
+    },
+    "cover": {
+      "required": ["headline"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "headline": { "$ref": "#/definitions/text", "description": "3 to 8 words. Must work alone in the feed." },
+        "sub": { "type": "string", "description": "One line that says why to swipe." }
+      },
+      "additionalProperties": false
+    },
+    "point": {
+      "required": ["headline"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "number": { "type": "string", "maxLength": 3, "description": "Optional marker such as 01. Only for real sequences." },
+        "headline": { "$ref": "#/definitions/text" },
+        "body": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "list": {
+      "required": ["headline", "items"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "headline": { "$ref": "#/definitions/text" },
+        "items": { "type": "array", "minItems": 2, "maxItems": 6, "items": { "$ref": "#/definitions/text" } }
+      },
+      "additionalProperties": false
+    },
+    "steps": {
+      "required": ["headline", "steps"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "headline": { "$ref": "#/definitions/text" },
+        "steps": {
+          "type": "array", "minItems": 2, "maxItems": 5,
+          "items": {
+            "type": "object", "required": ["title"], "additionalProperties": false,
+            "properties": { "title": { "$ref": "#/definitions/text" }, "detail": { "type": "string" } }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "quote": {
+      "required": ["quote", "author"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "quote": { "$ref": "#/definitions/text" },
+        "author": { "$ref": "#/definitions/text" },
+        "role": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "stat": {
+      "required": ["value", "label"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "value": { "type": "string", "minLength": 1, "maxLength": 8, "description": "The number, as it should appear: 72%, 4 h, 1:16." },
+        "label": { "$ref": "#/definitions/text" },
+        "body": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "compare": {
+      "required": ["left", "right"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "headline": { "type": "string" },
+        "left": { "$ref": "#/definitions/side" },
+        "right": { "$ref": "#/definitions/side" }
+      },
+      "additionalProperties": false
+    },
+    "side": {
+      "type": "object", "required": ["label", "items"], "additionalProperties": false,
+      "properties": {
+        "label": { "$ref": "#/definitions/text" },
+        "items": { "type": "array", "minItems": 1, "maxItems": 4, "items": { "$ref": "#/definitions/text" } }
+      }
+    },
+    "mythFact": {
+      "required": ["myth", "fact"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "myth": { "$ref": "#/definitions/text" },
+        "fact": { "$ref": "#/definitions/text" },
+        "body": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "cta": {
+      "required": ["headline", "action"],
+      "properties": {
+        "type": true, "image": true, "source": true, "alt": true, "notes": true,
+        "headline": { "$ref": "#/definitions/text" },
+        "body": { "type": "string" },
+        "action": { "$ref": "#/definitions/text", "description": "The one thing to do: save, follow, visit, reply." }
+      },
+      "additionalProperties": false
+    }
+  }
+}

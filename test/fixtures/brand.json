@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/brand.schema.json",
+  "name": "Broken Test Brand",
+  "handle": "@broken.example",
+  "colors": { "accent": "#FFD84D", "accentInk": "#FFFFFF" },
+  "fonts": { "mono": "Not A Real Font" },
+  "rules": { "minBodyPx": 44, "thumbWidthPx": 100 }
+}

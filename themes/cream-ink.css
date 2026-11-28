@@ -1,0 +1,49 @@
+/* cream-ink: warm paper, near-black ink, one cobalt accent.
+   Space Grotesk for display, Inter for text, JetBrains Mono for the chrome. */
+@import url("../node_modules/@fontsource/space-grotesk/700.css");
+@import url("../node_modules/@fontsource/inter/400.css");
+@import url("../node_modules/@fontsource/inter/600.css");
+@import url("../node_modules/@fontsource/jetbrains-mono/500.css");
+
+:root {
+  --paper: #F6F2E7;
+  --ink: #0E0F13;
+  --accent: #0F5FCC;
+  --accent-ink: #F6F2E7;
+  --muted: #45464E;
+  --font-display: "Space Grotesk";
+  --font-text: "Inter";
+  --font-mono: "JetBrains Mono";
+  --fs-cover: 126px;
+  --track-display: -0.035em;
+  --lh-display: 0.92;
+}
+
+.theme-cream-ink .top { padding-bottom: 22px; border-bottom: 3px solid var(--ink); }
+.theme-cream-ink .foot { font-weight: 500; }
+.theme-cream-ink .cue { color: var(--accent); }
+
+/* cover: a cobalt rule sits between headline and line, the one memorable mark */
+.theme-cream-ink .slide--cover .h-cover::after {
+  content: ""; display: block; width: 180px; height: 16px; background: var(--accent); margin-top: 44px;
+}
+.theme-cream-ink .slide--cover .stack { gap: 36px; }
+
+/* point: big cobalt index on a hairline */
+.theme-cream-ink .slide--point .index { font-size: 360px; letter-spacing: -0.06em; padding-bottom: 28px; border-bottom: 1px solid var(--ink); align-self: stretch; }
+
+/* stat on a cobalt field */
+.theme-cream-ink .slide--stat { background: var(--accent); color: var(--accent-ink); }
+.theme-cream-ink .slide--stat .stat-value { color: var(--accent-ink); }
+.theme-cream-ink .slide--stat .body,
+.theme-cream-ink .slide--stat .source { color: var(--accent-ink); }
+.theme-cream-ink .slide--stat .top { border-bottom-color: var(--accent-ink); }
+
+/* last slide inverts: ink page, cream type, cobalt action */
+.theme-cream-ink .slide.is-last { background: var(--ink); color: var(--paper); }
+.theme-cream-ink .slide.is-last .top { border-bottom-color: var(--paper); }
+.theme-cream-ink .slide.is-last .body,
+.theme-cream-ink .slide.is-last .source { color: #C9C6BC; }
+.theme-cream-ink .slide.is-last .action { background: var(--accent); color: #FFFFFF; }
+
+.theme-cream-ink .figure { border: 3px solid var(--ink); }

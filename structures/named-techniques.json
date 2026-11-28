@@ -1,0 +1,15 @@
+{
+  "theme": "editorial",
+  "structure": "named-techniques",
+  "notes": "Named techniques: several methods on one theme, one per slide, each with a name a reader could repeat to a colleague.",
+  "caption": "[WRITE: caption. Its own hook, one line of context, one call to action]",
+  "sources": [{ "fact": "[WRITE: any claim the techniques rest on]", "source": "[TO VERIFY: link or document]" }],
+  "slides": [
+    { "type": "cover", "headline": "[WRITE: the theme and how many techniques, 3 to 8 words]", "sub": "[WRITE: who they are for]" },
+    { "type": "point", "headline": "[WRITE: technique name 1]", "body": "[WRITE: how it works in 1 to 2 sentences]" },
+    { "type": "point", "headline": "[WRITE: technique name 2]", "body": "[WRITE: how it works]" },
+    { "type": "point", "headline": "[WRITE: technique name 3]", "body": "[WRITE: how it works]" },
+    { "type": "quote", "quote": "[WRITE: a real quote from a named source, or delete this slide]", "author": "[TO VERIFY: who said it]", "role": "[TO VERIFY: where]" },
+    { "type": "cta", "headline": "[WRITE: which one to start with]", "action": "[WRITE: one action]" }
+  ]
+}

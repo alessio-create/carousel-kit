@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/carousel.schema.json",
+  "slug": "roast-date",
+  "title": "Read the roast date, not the best-before",
+  "brand": "fieldnote/brand.json",
+  "theme": "editorial",
+  "structure": "opinion",
+  "caption": "Every bag we sell carries two dates, and only one of them tells you how the coffee will taste. The best-before date is about safety. The roast date is about flavour, and it is the one we plan our own brewing around. Here is how we read it, and what we are not claiming.",
+  "hashtags": ["#specialtycoffee", "#coffeeroasting", "#homebrewing"],
+  "sources": [
+    { "fact": "Our bags carry a best-before date 12 months after roasting", "source": "Fieldnote packaging spec (fictional demo brand)" },
+    { "fact": "Bags rest 7 days before shipping; filter roasts taste as intended from day 7 to day 30", "source": "Fieldnote cupping log (fictional demo brand)" },
+    { "fact": "Brew windows: filter day 7 to 30, espresso day 10 to 40, opened bag within 3 weeks", "source": "Fieldnote brew guide (fictional demo brand)" }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "Ignore the _best-before_ date on your coffee",
+      "sub": "The roast date tells you far more. Here is how we read it."
+    },
+    {
+      "type": "myth-fact",
+      "myth": "A best-before date tells you the coffee is fresh.",
+      "fact": "It only tells you it is safe.",
+      "body": "Our bags say best before 12 months after roasting. The flavour we roast for fades long before.",
+      "source": "Fieldnote packaging spec"
+    },
+    {
+      "type": "compare",
+      "headline": "What each date tells you",
+      "left": { "label": "Best-before", "items": ["Safe to drink", "Set a year ahead", "Silent on taste"] },
+      "right": { "label": "Roast date", "items": ["When flavour starts", "Printed the day we roast", "Tells you when to brew"] }
+    },
+    {
+      "type": "stat",
+      "value": "7",
+      "label": "days of rest before any bag leaves the roastery.",
+      "body": "Fresh off the roaster, beans release gas that makes extraction uneven.",
+      "source": "Fieldnote cupping log"
+    },
+    {
+      "type": "list",
+      "headline": "When to brew",
+      "items": ["Filter: day 7 to day 30", "Espresso: day 10 to day 40", "Opened bag: within 3 weeks"],
+      "source": "Fieldnote brew guide"
+    },
+    {
+      "type": "point",
+      "headline": "What we are _not_ saying",
+      "body": "A bag past day 30 is still safe and still worth brewing. It tastes flatter, so grind a little finer or brew it as cold brew."
+    },
+    {
+      "type": "cta",
+      "headline": "Check the bag you have open",
+      "body": "Find the roast date, count the days, and match it to slide 5.",
+      "action": "Save for your next order"
+    }
+  ]
+}

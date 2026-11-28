@@ -1,0 +1,58 @@
+/* editorial: black on white, a serif with real contrast for headlines,
+   hairlines and a masthead. Instrument Serif, Inter, JetBrains Mono. */
+@import url("../node_modules/@fontsource/instrument-serif/400.css");
+@import url("../node_modules/@fontsource/instrument-serif/400-italic.css");
+@import url("../node_modules/@fontsource/inter/400.css");
+@import url("../node_modules/@fontsource/inter/600.css");
+@import url("../node_modules/@fontsource/jetbrains-mono/500.css");
+
+:root {
+  --paper: #FBFAF7;
+  --ink: #0B0B0B;
+  --accent: #0B0B0B;
+  --accent-ink: #FBFAF7;
+  --muted: #4A4A4A;
+  --font-display: "Instrument Serif";
+  --font-text: "Inter";
+  --font-mono: "JetBrains Mono";
+  --w-display: 400;
+  --fs-cover: 156px;
+  --fs-h: 104px;
+  --fs-quote: 80px;
+  --fs-stat: 340px;
+  --fs-index: 150px;
+  --lh-display: 0.96;
+  --track-display: -0.015em;
+}
+
+/* masthead: name in serif italic between a heavy and a hairline rule */
+.theme-editorial .top {
+  border-top: 6px solid var(--ink); padding-top: 18px;
+  border-bottom: 1px solid var(--ink); padding-bottom: 18px;
+}
+.theme-editorial .top .brand { font-family: var(--font-display), serif; font-style: italic; font-size: 34px; }
+.theme-editorial .foot { border-top: 1px solid var(--ink); padding-top: 18px; }
+.theme-editorial em { font-style: italic; }
+
+.theme-editorial .slide--cover .h-cover { font-size: var(--fs-cover); }
+.theme-editorial .slide--cover .sub { font-size: 38px; max-width: 760px; }
+
+.theme-editorial .index { font-style: italic; }
+.theme-editorial .items li::before { width: 28px; height: 2px; transform: translateY(-11px); }
+.theme-editorial .quote { font-style: italic; }
+.theme-editorial .quote::before { content: "\201C"; display: block; font-size: 220px; line-height: 0.6; height: 92px; }
+.theme-editorial .stat-value { letter-spacing: -0.03em; }
+
+.theme-editorial .myth { border-bottom-width: 1px; }
+.theme-editorial .myth-text { font-family: var(--font-display), serif; font-style: italic; font-size: 52px; line-height: 1.08; color: var(--muted); }
+.theme-editorial .label { color: var(--ink); }
+
+/* last slide: black page, white type, white action block */
+.theme-editorial .slide.is-last { background: var(--ink); color: var(--paper); }
+.theme-editorial .slide.is-last .top { border-top-color: var(--paper); border-bottom-color: var(--paper); }
+.theme-editorial .slide.is-last .foot { border-top-color: var(--paper); }
+.theme-editorial .slide.is-last .body,
+.theme-editorial .slide.is-last .source { color: #CFCFCF; }
+.theme-editorial .slide.is-last .action { background: var(--paper); color: var(--ink); }
+
+.theme-editorial .figure { filter: grayscale(1) contrast(1.05); }

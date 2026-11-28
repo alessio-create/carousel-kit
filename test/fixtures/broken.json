@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/carousel.schema.json",
+  "slug": "broken",
+  "title": "A carousel that must fail every check",
+  "brand": "brand.json",
+  "theme": "cream-ink",
+  "structure": "exact-list",
+  "caption": "Fixture for the failing-case test. Never publish.",
+  "slides": [
+    {
+      "type": "cover",
+      "headline": "5 mistakes on a pale photo",
+      "sub": "White text over a light image with a weak scrim at the top.",
+      "image": {
+        "src": "pale-photo.svg",
+        "layout": "full",
+        "alt": "A pale cream background with two soft white circles."
+      }
+    },
+    {
+      "type": "point",
+      "number": "01",
+      "headline": "Supercalifragilisticexpialidocious extraction",
+      "body": "A word this long cannot wrap, so it runs past the edge of its box."
+    },
+    {
+      "type": "stat",
+      "value": "73%",
+      "label": "of home brewers grind too coarse [TO VERIFY: source for 73%]"
+    },
+    {
+      "type": "list",
+      "headline": "Too much text for one slide",
+      "items": [
+        "This item is long enough to wrap onto two or three lines on its own, and then some more",
+        "And this one is also long enough to wrap onto two or three lines at this size",
+        "A third long item that keeps pushing the list further down the slide",
+        "A fourth long item that pushes everything past the bottom of the frame",
+        "A fifth long item, because the copy fit in the draft so it went in",
+        "A sixth item that has nowhere left to go on the slide at all"
+      ]
+    },
+    {
+      "type": "cta",
+      "headline": "The last slide",
+      "action": "White on yellow fails too"
+    }
+  ]
+}

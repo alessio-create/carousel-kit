@@ -1,0 +1,15 @@
+{
+  "theme": "editorial",
+  "structure": "opinion",
+  "notes": "Opinion: a position the brand can defend. Specific evidence on each slide, and one slide that says plainly what you are not attacking, so it reads as a fair argument.",
+  "caption": "[WRITE: caption. Its own hook, one line of context, one call to action]",
+  "sources": [{ "fact": "[WRITE: each piece of evidence]", "source": "[TO VERIFY: link or document]" }],
+  "slides": [
+    { "type": "cover", "headline": "[WRITE: the position, 3 to 8 words]", "sub": "[WRITE: the reason in one line]" },
+    { "type": "myth-fact", "myth": "[WRITE: the belief you disagree with, stated fairly]", "fact": "[WRITE: what the evidence shows]", "body": "[WRITE: the evidence]", "source": "[TO VERIFY: source]" },
+    { "type": "compare", "headline": "[WRITE: the two options side by side]", "left": { "label": "[WRITE: option A]", "items": ["[WRITE]", "[WRITE]", "[WRITE]"] }, "right": { "label": "[WRITE: option B]", "items": ["[WRITE]", "[WRITE]", "[WRITE]"] } },
+    { "type": "stat", "value": "00", "label": "[WRITE: what the number measures]", "source": "[TO VERIFY: source]" },
+    { "type": "point", "headline": "What we are _not_ saying", "body": "[WRITE: the fair limit of your position]" },
+    { "type": "cta", "headline": "[WRITE: what the reader can check today]", "action": "[WRITE: one action]" }
+  ]
+}

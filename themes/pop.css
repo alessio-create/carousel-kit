@@ -1,0 +1,51 @@
+/* pop: one bold colour field, heavy sans, black type.
+   Archivo at 900 for display, Archivo 500/700 for text, JetBrains Mono for the chrome. */
+@import url("../node_modules/@fontsource/archivo/500.css");
+@import url("../node_modules/@fontsource/archivo/700.css");
+@import url("../node_modules/@fontsource/archivo/900.css");
+@import url("../node_modules/@fontsource/archivo/900-italic.css");
+@import url("../node_modules/@fontsource/jetbrains-mono/500.css");
+
+:root {
+  --paper: #FF5A36;      /* the field */
+  --ink: #111111;
+  --accent: #111111;
+  --accent-ink: #FF5A36;
+  --muted: #2A140E;
+  --font-display: "Archivo";
+  --font-text: "Archivo";
+  --font-mono: "JetBrains Mono";
+  --w-display: 900;
+  --w-strong: 700;
+  --fs-cover: 132px;
+  --fs-h: 96px;
+  --fs-stat: 330px;
+  --lh-display: 0.88;
+  --track-display: -0.04em;
+}
+
+.theme-pop .slide { font-weight: 500; }
+.theme-pop .top .brand { font-family: var(--font-display), sans-serif; font-weight: 900; font-size: 30px; letter-spacing: -0.02em; }
+
+/* cover: the line sits on a black bar, the swipe cue is a black tab */
+.theme-pop .slide--cover .sub {
+  align-self: flex-start; background: var(--ink); color: var(--paper);
+  padding: 18px 26px; font-weight: 700; line-height: 1.22;
+}
+.theme-pop .cue { background: var(--ink); color: var(--paper); padding: 12px 18px; }
+
+.theme-pop .index { font-size: 360px; letter-spacing: -0.06em; }
+.theme-pop .items li::before { border-radius: 50%; width: 18px; height: 18px; }
+.theme-pop .step-n { font-family: var(--font-display), sans-serif; font-weight: 900; }
+.theme-pop .side { border-top-width: 8px; }
+.theme-pop .myth { border-bottom-width: 8px; }
+.theme-pop .action { font-weight: 900; padding: 26px 36px; }
+
+/* last slide: black field, orange type */
+.theme-pop .slide.is-last { background: var(--ink); color: var(--paper); }
+.theme-pop .slide.is-last .body,
+.theme-pop .slide.is-last .source { color: #FFB8A6; }
+.theme-pop .slide.is-last .action { background: var(--paper); color: var(--ink); }
+.theme-pop .slide.is-last .cue { background: var(--paper); color: var(--ink); }
+
+.theme-pop .figure { border: 8px solid var(--ink); }

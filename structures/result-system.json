@@ -1,0 +1,16 @@
+{
+  "theme": "cream-ink",
+  "structure": "result-system",
+  "notes": "Result, then system: a real result with a method behind it. Cover states the result, middle slides name the real steps, the last content slide shows the receipt.",
+  "caption": "[WRITE: caption. Its own hook, one line of context, one call to action]",
+  "sources": [{ "fact": "[WRITE: the result and every number]", "source": "[TO VERIFY: link, screenshot or document]" }],
+  "slides": [
+    { "type": "cover", "headline": "[WRITE: the result with its number, 3 to 8 words]", "sub": "[WRITE: who did it and in how long]" },
+    { "type": "stat", "value": "00", "label": "[WRITE: what the number measures]", "body": "[WRITE: the before, so the number has a baseline]", "source": "[TO VERIFY: where the number comes from]" },
+    { "type": "point", "number": "01", "headline": "[WRITE: step 1, a verb first]", "body": "[WRITE: what was done, concretely]" },
+    { "type": "point", "number": "02", "headline": "[WRITE: step 2]", "body": "[WRITE: what was done]" },
+    { "type": "point", "number": "03", "headline": "[WRITE: step 3]", "body": "[WRITE: what was done]" },
+    { "type": "point", "headline": "[WRITE: the receipt: what proves it]", "body": "[WRITE: the document, screenshot or source a reader can check]", "notes": "Add an image of the receipt with alt text if you have one." },
+    { "type": "cta", "headline": "[WRITE: the one thing to try this week]", "action": "[WRITE: one action]" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "../../schema/brand.schema.json",
+  "name": "Fieldnote Coffee Roasters",
+  "handle": "@fieldnote.example",
+  "logo": "logo.svg",
+  "footer": { "style": "logo" }
+}

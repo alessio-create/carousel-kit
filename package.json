@@ -1,0 +1,27 @@
+{
+  "name": "carousel-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTML/CSS carousel templates rendered to PNG and PDF with Playwright, checked before they ship, plus a Claude Code skill that writes them.",
+  "author": "Alessio D'Aleo",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "render": "node src/render.js",
+    "check": "node src/check.js",
+    "new": "node src/new.js",
+    "test": "node test/run.js"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "5.3.0",
+    "@fontsource/instrument-serif": "5.3.0",
+    "@fontsource/inter": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "@fontsource/space-grotesk": "5.3.0",
+    "ajv": "8.20.0",
+    "playwright": "1.65.1"
+  }
+}

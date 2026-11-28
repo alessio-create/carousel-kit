@@ -1,0 +1,21 @@
+{
+  "theme": "cream-ink",
+  "structure": "walkthrough",
+  "notes": "Walkthrough: how something is done. Show the finished result first, then an overview of the steps (4 steps, 10 minutes), then one step per slide.",
+  "caption": "[WRITE: caption. Its own hook, one line of context, one call to action]",
+  "sources": [{ "fact": "[WRITE: quantities, times, settings]", "source": "[TO VERIFY: link or document]" }],
+  "slides": [
+    { "type": "cover", "headline": "[WRITE: the finished result, 3 to 8 words]", "sub": "[WRITE: what you need and how long it takes]", "notes": "Add an image of the finished result with alt text." },
+    { "type": "steps", "headline": "[WRITE: 4 steps, N minutes]", "steps": [
+      { "title": "[WRITE: step 1]", "detail": "[WRITE: the key setting]" },
+      { "title": "[WRITE: step 2]", "detail": "[WRITE]" },
+      { "title": "[WRITE: step 3]", "detail": "[WRITE]" },
+      { "title": "[WRITE: step 4]", "detail": "[WRITE]" }
+    ] },
+    { "type": "point", "number": "01", "headline": "[WRITE: step 1, a verb first]", "body": "[WRITE: how, and the mistake to avoid]" },
+    { "type": "point", "number": "02", "headline": "[WRITE: step 2]", "body": "[WRITE]" },
+    { "type": "point", "number": "03", "headline": "[WRITE: step 3]", "body": "[WRITE]" },
+    { "type": "point", "number": "04", "headline": "[WRITE: step 4]", "body": "[WRITE]" },
+    { "type": "cta", "headline": "[WRITE: what to do with the result]", "action": "[WRITE: one action]" }
+  ]
+}
